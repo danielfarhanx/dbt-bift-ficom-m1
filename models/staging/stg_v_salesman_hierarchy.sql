@@ -1,6 +1,7 @@
 with source as (
 
     select * from {{ source('raw_ficom', 'v_salesman_hierarchy') }}
+    where distributor_id is not null and sls_id is not null
 
 ),
 
