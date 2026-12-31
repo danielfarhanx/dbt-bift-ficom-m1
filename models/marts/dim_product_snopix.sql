@@ -12,6 +12,7 @@
 with staging as (
 
     select * from {{ ref('stg_m_product_snopix') }}
+    where pcode is not null
 
 ),
 
